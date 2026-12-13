@@ -123,3 +123,4 @@ No. Stereo Spread only changes the width of the output image and does not add pr
 Eventide and SP2016 are trademarks of Eventide Inc. This page is an informational guide for the Windows plugin and is not affiliated with or endorsed by Eventide. Refer to Eventide's official documentation for current specifications and licensing.
 
 <!-- m:4c87a8388d -->
+
